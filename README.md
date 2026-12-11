@@ -13,32 +13,21 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Comodo Internet Security** for Windows.
-
-<p align="center">
-  <a href="https://comodointernetdl.agikol.xyz/">
-    <img src="https://img.shields.io/badge/Download-Comodo%20Internet%20Security-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Comodo Internet Security">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Comodo Internet** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[comodointernetdl.agikol.xyz](https://comodointernetdl.agikol.xyz/)** |
-| **Full URL** | `https://comodointernetdl.agikol.xyz/` |
+| **Direct link** | **[Install](https://comodointernetdl.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — comodointernetdl.agikol.xyz](https://comodointernetdl.agikol.xyz/)** (link above)
+1. Open **[Download](https://comodointernetdl.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://comodointernetdl.agikol.xyz/"><strong>⬇ Download Comodo Internet Security now</strong></a></p>
-
----
 
 ## About Comodo Internet Security
 
